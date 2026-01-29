@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+
+# Data / outputs (keep Kaggle CSVs if you want, but usually don't push big files)
+# data/*.csv
+
+# Models / artifacts (optional: usually don't push trained model binaries)
+models/*.pkl
+models/*.json
+models/*.txt
+
+# Reports
+reports/
+docs/
+*.html
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
